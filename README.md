@@ -1,7 +1,6 @@
-<h1 align="center">Hi 👋, I'm Brahmpreet Singh</h1>
-<h3 align="center">
-Engineering Student | Open Source Learner | AI/ML Enthusiast
-</h3>
+# Hi 👋, I'm Brahmpreet Singh
+
+### Electronics & Computer Engineering Student | Software Developer | AI/ML Enthusiast
 
 <p align="center">
   <a href="https://brahmpreet.vercel.app/">
@@ -14,36 +13,37 @@ Engineering Student | Open Source Learner | AI/ML Enthusiast
     <img src="https://img.shields.io/badge/LeetCode-yellow?style=for-the-badge">
   </a>
 </p>
-</p>
 
 ---
 
-### 🔭 I’m currently working on
-- Building a strong open-source foundation  
-- Making consistent and meaningful GitHub contributions  
+### 🔭 What I'm Working On
+- Building software applications and backend systems
+- Developing Python-based tools, API integrations, and AI-powered applications
+- Exploring practical applications of AI and automation
+- Improving code quality, debugging, and software engineering practices
 
-### 🌱 I’m currently learning about
-- Artificial Intelligence & Machine Learning  
-- Git, GitHub, and open-source workflows  
+### 🌱 Technologies & Interests
+- **Languages:** Python, C++, JavaScript, SQL
+- **Backend & APIs:** FastAPI, REST APIs, HTTP, PostgreSQL
+- **AI/ML:** Generative AI, LLMs, Retrieval-Augmented Generation (RAG)
+- **Tools:** Git, GitHub, Linux, VS Code, Cursor
+- **Interests:** Backend Engineering, API Development, AI Engineering, Automation
 
-### 👯 I’m looking to collaborate on
-- Beginner-friendly open-source projects  
-- Python, documentation, and web-based repositories  
+### 👯 Open to Collaborate On
+- Python and backend development projects
+- API integrations and developer tools
+- AI-powered applications and automation
+- Open-source software projects
 
-### 🤔 I’m looking for help with
-- Learning Python
-- Understanding real-world open-source standards  
+### 💬 Areas of Interest
+- Software Development & Problem Solving
+- Backend Architecture and API Design
+- AI-assisted Software Engineering
+- Data Structures & Algorithms
 
-### 💬 Ask me about
-- Getting started with open source  
-- GitHub basics and contribution workflows  
-
-### 😄 Pronouns
-- He / Him  
-
-### ⚡ Fun facts
-- Plays chess  
-- Solves a Rubik’s Cube in under a minute  
-- Learning Russian as a fourth language  
-- Types at 50+ WPM  
-- Trains regularly at the gym 😊
+### ⚡ Beyond Coding
+- Plays chess
+- Solves a Rubik's Cube in under a minute
+- Learning Russian as a fourth language
+- Types at 50+ WPM
+- Regularly trains at the gym
